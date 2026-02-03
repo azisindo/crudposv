@@ -1,0 +1,109 @@
+object Design_forms: TDesign_forms
+  Left = 497
+  Height = 425
+  Top = 30
+  Width = 913
+  Anchors = [akTop, akLeft, akRight]
+  Caption = 'Design_forms'
+  ClientHeight = 425
+  ClientWidth = 913
+  LCLVersion = '4.99.0.0'
+  object lbl_nama: TLabel
+    AnchorSideTop.Control = Owner
+    Left = 12
+    Height = 18
+    Top = 7
+    Width = 43
+    BorderSpacing.Around = 7
+    Caption = 'Nama'
+  end
+  object ed_nama: TEdit
+    AnchorSideTop.Control = Owner
+    Left = 86
+    Height = 29
+    Top = 7
+    Width = 819
+    Anchors = [akTop, akLeft, akRight]
+    BorderSpacing.Around = 7
+    TabOrder = 0
+  end
+  object lbl_alamat: TLabel
+    AnchorSideTop.Control = ed_nama
+    AnchorSideTop.Side = asrBottom
+    Left = 8
+    Height = 18
+    Top = 43
+    Width = 52
+    BorderSpacing.Around = 7
+    Caption = 'Alamat'
+  end
+  object ed_alamat: TEdit
+    AnchorSideTop.Control = ed_nama
+    AnchorSideTop.Side = asrBottom
+    Left = 86
+    Height = 29
+    Top = 43
+    Width = 819
+    Anchors = [akTop, akLeft, akRight]
+    BorderSpacing.Around = 7
+    TabOrder = 1
+  end
+  object lbl_srv_default: TLabel
+    AnchorSideTop.Control = ed_alamat
+    AnchorSideTop.Side = asrBottom
+    AnchorSideRight.Control = Owner
+    AnchorSideRight.Side = asrBottom
+    Left = 85
+    Height = 18
+    Top = 79
+    Width = 821
+    Anchors = [akTop, akLeft, akRight]
+    BorderSpacing.Around = 7
+    Caption = 'Server default'
+  end
+  object btn_save: TButton
+    AnchorSideTop.Control = lbl_srv_default
+    AnchorSideTop.Side = asrBottom
+    Left = 830
+    Height = 25
+    Top = 104
+    Width = 75
+    Anchors = [akTop, akRight]
+    BorderSpacing.Around = 7
+    Caption = 'Simpan'
+    TabOrder = 2
+  end
+  object btn_batal: TButton
+    AnchorSideTop.Control = lbl_srv_default
+    AnchorSideTop.Side = asrBottom
+    Left = 735
+    Height = 25
+    Top = 104
+    Width = 75
+    Anchors = [akTop, akRight]
+    Caption = 'Batal'
+    TabOrder = 3
+  end
+  object Panel1: TPanel
+    Left = 0
+    Height = 147
+    Top = 278
+    Width = 913
+    Align = alBottom
+    ClientHeight = 147
+    ClientWidth = 913
+    Color = clBtnShadow
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 4
+    object Label1: TLabel
+      AnchorSideTop.Control = Panel1
+      Left = 12
+      Height = 18
+      Top = 8
+      Width = 48
+      BorderSpacing.Around = 7
+      Caption = 'Nama '
+    end
+  end
+end

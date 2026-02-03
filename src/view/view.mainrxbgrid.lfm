@@ -1,0 +1,400 @@
+object Form1: TForm1
+  Left = 342
+  Height = 432
+  Top = 30
+  Width = 600
+  Caption = 'Form1'
+  ClientHeight = 432
+  ClientWidth = 600
+  LCLVersion = '4.99.0.0'
+  OnShow = FormShow
+  object RxDBGrid1: TRxDBGrid
+    Left = 0
+    Height = 372
+    Top = 0
+    Width = 600
+    ColumnDefValues.BlobText = '(blob)'
+    TitleButtons = False
+    AutoSort = True
+    Columns = <    
+      item
+        Title.Alignment = taCenter
+        Title.Orientation = toHorizontal
+        Title.Caption = 'Kode'
+        Width = 50
+        FieldName = 'kode_barang'
+        EditButtons = <>
+        Filter.DropDownRows = 0
+        Filter.EmptyValue = '(Empty)'
+        Filter.NotEmptyValue = '(Not empty)'
+        Filter.AllValue = '(All values)'
+        Filter.EmptyFont.Style = [fsItalic]
+        Filter.ItemIndex = -1
+        Footers = <>
+      end    
+      item
+        Title.Alignment = taCenter
+        Title.MultiLine = True
+        Title.Orientation = toHorizontal
+        Title.Caption = 'Nama Barang'
+        Width = 200
+        FieldName = 'nama_barang'
+        EditButtons = <>
+        Filter.DropDownRows = 0
+        Filter.EmptyValue = '(Empty)'
+        Filter.NotEmptyValue = '(Not empty)'
+        Filter.AllValue = '(All values)'
+        Filter.EmptyFont.Style = [fsItalic]
+        Filter.ItemIndex = -1
+        Footers = <>
+      end    
+      item
+        Title.Alignment = taCenter
+        Title.Orientation = toHorizontal
+        Title.Caption = 'qty'
+        FieldName = 'qty'
+        EditButtons = <>
+        Filter.DropDownRows = 0
+        Filter.EmptyValue = '(Empty)'
+        Filter.NotEmptyValue = '(Not empty)'
+        Filter.AllValue = '(All values)'
+        Filter.EmptyFont.Style = [fsItalic]
+        Filter.ItemIndex = -1
+        Footers = <>
+      end    
+      item
+        Title.Alignment = taCenter
+        Title.Orientation = toHorizontal
+        Title.Caption = 'Harga'
+        FieldName = 'harga_barang'
+        EditButtons = <>
+        Filter.DropDownRows = 0
+        Filter.EmptyValue = '(Empty)'
+        Filter.NotEmptyValue = '(Not empty)'
+        Filter.AllValue = '(All values)'
+        Filter.EmptyFont.Style = [fsItalic]
+        Filter.ItemIndex = -1
+        Footer.Value = 'total harga'
+        Footer.ValueType = fvtStaticText
+        Footers = <>
+      end    
+      item
+        Title.Alignment = taCenter
+        Title.MultiLine = True
+        Title.Orientation = toHorizontal
+        Title.Caption = 'Total Harga'
+        FieldName = 'harga'
+        DisplayFormat = '#,##0'
+        EditButtons = <        
+          item
+            Glyph.Data = {
+              C6010000424DC60100000000000036000000280000000A0000000A0000000100
+              2000000000009001000064000000640000000000000000000000000000000000
+              0000000000000000000000000000000000000000000000000000000000000000
+              000000000000000000000000000000000000414141FF414141FF000000000000
+              0000000000000000000000000000000000000000000000000000414141FF4141
+              41FF000000000000000000000000000000000000000000000000000000000000
+              0000414141FF414141FF00000000000000000000000000000000000000004141
+              41FF414141FF414141FF414141FF414141FF414141FF414141FF414141FF0000
+              000000000000414141FF414141FF414141FF414141FF414141FF414141FF4141
+              41FF414141FF0000000000000000000000000000000000000000414141FF4141
+              41FF000000000000000000000000000000000000000000000000000000000000
+              0000414141FF414141FF00000000000000000000000000000000000000000000
+              00000000000000000000414141FF414141FF0000000000000000000000000000
+              0000000000000000000000000000000000000000000000000000000000000000
+              00000000000000000000
+            }
+            Style = ebsPlusRx
+          end>
+        Filter.DropDownRows = 0
+        Filter.EmptyValue = '(Empty)'
+        Filter.NotEmptyValue = '(Not empty)'
+        Filter.AllValue = '(All values)'
+        Filter.EmptyFont.Style = [fsItalic]
+        Filter.ItemIndex = -1
+        Footers = <        
+          item
+            Alignment = taRightJustify
+            DisplayFormat = '#,##0'
+            FieldName = 'harga'
+            Value = 'nilai'
+            ValueType = fvtSum
+          end>
+      end>
+    KeyStrokes = <    
+      item
+        Command = rxgcShowFindDlg
+        ShortCut = 16454
+        Enabled = True
+      end    
+      item
+        Command = rxgcShowColumnsDlg
+        ShortCut = 16471
+        Enabled = True
+      end    
+      item
+        Command = rxgcShowFilterDlg
+        ShortCut = 16468
+        Enabled = True
+      end    
+      item
+        Command = rxgcShowSortDlg
+        ShortCut = 16467
+        Enabled = True
+      end    
+      item
+        Command = rxgcShowQuickFilter
+        ShortCut = 16465
+        Enabled = True
+      end    
+      item
+        Command = rxgcHideQuickFilter
+        ShortCut = 16456
+        Enabled = True
+      end    
+      item
+        Command = rxgcSelectAll
+        ShortCut = 16449
+        Enabled = True
+      end    
+      item
+        Command = rxgcDeSelectAll
+        ShortCut = 16429
+        Enabled = True
+      end    
+      item
+        Command = rxgcInvertSelection
+        ShortCut = 16426
+        Enabled = True
+      end    
+      item
+        Command = rxgcOptimizeColumnsWidth
+        ShortCut = 16427
+        Enabled = True
+      end    
+      item
+        Command = rxgcCopyCellValue
+        ShortCut = 16451
+        Enabled = True
+      end>
+    FooterOptions.Active = True
+    FooterOptions.RowCount = 1
+    FooterOptions.DrawFullLine = True
+    SearchOptions.QuickSearchOptions = [loCaseInsensitive, loPartialKey]
+    SearchOptions.FromStart = False
+    OptionsRx = [rdgAllowColumnsForm, rdgAllowDialogFind, rdgFooterRows, rdgAllowQuickFilter]
+    FooterRowCount = 1
+    Align = alTop
+    Color = clWindow
+    DrawFullLine = True
+    SelectedColor = clHighlight
+    GridLineColor = clGradientActiveCaption
+    DataSource = MyDataSource1
+    DoubleBuffered = False
+    Options = [dgEditing, dgTitles, dgIndicator, dgColumnResize, dgColumnMove, dgColLines, dgRowLines, dgAlwaysShowSelection, dgConfirmDelete, dgCancelOnExit]
+    ParentDoubleBuffered = False
+    TabOrder = 0
+    OnColExit = RxDBGrid1ColExit
+    OnExit = RxDBGrid1Exit
+    OnKeyDown = RxDBGrid1KeyDown
+    OnKeyUp = RxDBGrid1KeyUp
+  end
+  object Button1: TButton
+    Left = 300
+    Height = 25
+    Top = 392
+    Width = 75
+    Caption = 'Button1'
+    TabOrder = 1
+    OnClick = Button1Click
+  end
+  object Edit1: TEdit
+    Left = 92
+    Height = 29
+    Top = 392
+    Width = 196
+    TabOrder = 2
+    Text = 'Edit1'
+  end
+  object BCButtonFocus1: TBCButtonFocus
+    Left = 404
+    Height = 34
+    Top = 383
+    Width = 86
+    StateClicked.Background.Color = 16245964
+    StateClicked.Background.Gradient1.StartColor = 16577765
+    StateClicked.Background.Gradient1.EndColor = 16180676
+    StateClicked.Background.Gradient1.GradientType = gtLinear
+    StateClicked.Background.Gradient1.Point1XPercent = 0
+    StateClicked.Background.Gradient1.Point1YPercent = 0
+    StateClicked.Background.Gradient1.Point2XPercent = 0
+    StateClicked.Background.Gradient1.Point2YPercent = 100
+    StateClicked.Background.Gradient2.StartColor = 15716760
+    StateClicked.Background.Gradient2.EndColor = 14398312
+    StateClicked.Background.Gradient2.GradientType = gtLinear
+    StateClicked.Background.Gradient2.Point1XPercent = 0
+    StateClicked.Background.Gradient2.Point1YPercent = 0
+    StateClicked.Background.Gradient2.Point2XPercent = 0
+    StateClicked.Background.Gradient2.Point2YPercent = 100
+    StateClicked.Background.Gradient1EndPercent = 55
+    StateClicked.Background.Style = bbsColor
+    StateClicked.Border.Color = 10048512
+    StateClicked.Border.LightColor = clBlack
+    StateClicked.Border.LightOpacity = 100
+    StateClicked.Border.Style = bboSolid
+    StateClicked.FontEx.Color = clBlack
+    StateClicked.FontEx.FontQuality = fqSystemClearType
+    StateClicked.FontEx.Shadow = False
+    StateClicked.FontEx.ShadowRadius = 5
+    StateClicked.FontEx.ShadowOffsetX = 5
+    StateClicked.FontEx.ShadowOffsetY = 5
+    StateClicked.FontEx.Style = []
+    StateHover.Background.Color = 16511461
+    StateHover.Background.Gradient1.StartColor = 16643818
+    StateHover.Background.Gradient1.EndColor = 16576729
+    StateHover.Background.Gradient1.GradientType = gtLinear
+    StateHover.Background.Gradient1.Point1XPercent = 0
+    StateHover.Background.Gradient1.Point1YPercent = 0
+    StateHover.Background.Gradient1.Point2XPercent = 0
+    StateHover.Background.Gradient1.Point2YPercent = 100
+    StateHover.Background.Gradient2.StartColor = 16639678
+    StateHover.Background.Gradient2.EndColor = 16112039
+    StateHover.Background.Gradient2.GradientType = gtLinear
+    StateHover.Background.Gradient2.Point1XPercent = 0
+    StateHover.Background.Gradient2.Point1YPercent = 0
+    StateHover.Background.Gradient2.Point2XPercent = 0
+    StateHover.Background.Gradient2.Point2YPercent = 100
+    StateHover.Background.Gradient1EndPercent = 50
+    StateHover.Background.Style = bbsColor
+    StateHover.Border.Color = 14120960
+    StateHover.Border.LightOpacity = 200
+    StateHover.Border.Style = bboSolid
+    StateHover.FontEx.Color = clBlack
+    StateHover.FontEx.FontQuality = fqSystemClearType
+    StateHover.FontEx.Shadow = False
+    StateHover.FontEx.ShadowRadius = 5
+    StateHover.FontEx.ShadowOffsetX = 5
+    StateHover.FontEx.ShadowOffsetY = 5
+    StateHover.FontEx.Style = []
+    StateNormal.Background.Color = 14803425
+    StateNormal.Background.Gradient1.StartColor = 15921906
+    StateNormal.Background.Gradient1.EndColor = 15461355
+    StateNormal.Background.Gradient1.GradientType = gtLinear
+    StateNormal.Background.Gradient1.Point1XPercent = 0
+    StateNormal.Background.Gradient1.Point1YPercent = 0
+    StateNormal.Background.Gradient1.Point2XPercent = 0
+    StateNormal.Background.Gradient1.Point2YPercent = 100
+    StateNormal.Background.Gradient2.StartColor = 14540253
+    StateNormal.Background.Gradient2.EndColor = 13619151
+    StateNormal.Background.Gradient2.GradientType = gtLinear
+    StateNormal.Background.Gradient2.Point1XPercent = 0
+    StateNormal.Background.Gradient2.Point1YPercent = 0
+    StateNormal.Background.Gradient2.Point2XPercent = 0
+    StateNormal.Background.Gradient2.Point2YPercent = 100
+    StateNormal.Background.Gradient1EndPercent = 50
+    StateNormal.Background.Style = bbsColor
+    StateNormal.Border.Color = 11382189
+    StateNormal.Border.LightOpacity = 200
+    StateNormal.Border.Style = bboSolid
+    StateNormal.FontEx.Color = clBlack
+    StateNormal.FontEx.FontQuality = fqSystemClearType
+    StateNormal.FontEx.Shadow = False
+    StateNormal.FontEx.ShadowRadius = 5
+    StateNormal.FontEx.ShadowOffsetX = 5
+    StateNormal.FontEx.ShadowOffsetY = 5
+    StateNormal.FontEx.Style = []
+    Caption = 'SAVE'
+    Color = clNone
+    DropDownWidth = 16
+    DropDownArrowSize = 8
+    GlobalOpacity = 255
+    OnClick = BCButtonFocus1Click
+    ParentColor = False
+    Rounding.RoundX = 0
+    Rounding.RoundY = 0
+    RoundingDropDown.RoundX = 1
+    RoundingDropDown.RoundY = 1
+    TextApplyGlobalOpacity = False
+    MemoryUsage = bmuLowF
+    TabOrder = 3
+  end
+  object MyConnection1: TMyConnection
+    Database = 'latihan'
+    Port = 10927
+    Username = 'avnadmin'
+    Server = 'mysql-iddevazis-devjosone-ce20.h.aivencloud.com'
+    Left = 12
+    Top = 360
+    EncryptedPassword = 'BEFFA9FFB1FFACFFA0FFCAFF86FFBCFFCBFF8AFFBEFF85FF8EFFADFFC9FF90FF9EFFABFF92FFA8FF86FF93FFC8FFABFF'
+  end
+  object MyQuery1: TMyQuery
+    Connection = MyConnection1
+    SQL.Strings = (
+      'select * from latihan.transaksi_penjualan'
+    )
+    FilterOptions = []
+    OnCalcFields = MyQuery1CalcFields
+    Left = 68
+    Top = 356
+    object MyQuery1kode_barang: TStringField
+      DisplayWidth = 10
+      FieldKind = fkData
+      FieldName = 'kode_barang'
+      Index = 0
+      LookupCache = False
+      Origin = 'transaksi_penjualan.kode_barang'
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+      OnValidate = MyQuery1kode_barangValidate
+      Size = 150
+    end
+    object MyQuery1nama_barang: TStringField
+      DisplayWidth = 30
+      FieldKind = fkData
+      FieldName = 'nama_barang'
+      Index = 1
+      LookupCache = False
+      Origin = 'transaksi_penjualan.nama_barang'
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+      Size = 300
+    end
+    object MyQuery1qty: TLongintField
+      DisplayWidth = 6
+      FieldKind = fkData
+      FieldName = 'qty'
+      Index = 2
+      LookupCache = False
+      Origin = 'transaksi_penjualan.qty'
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+    end
+    object MyQuery1harga_barang: TLongintField
+      FieldKind = fkData
+      FieldName = 'harga_barang'
+      Index = 3
+      LookupCache = False
+      Origin = 'transaksi_penjualan.harga_barang'
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+    end
+    object MyQuery1harga: TLongintField
+      FieldKind = fkCalculated
+      FieldName = 'harga'
+      Index = 4
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere, pfRefreshOnInsert, pfRefreshOnUpdate]
+      ReadOnly = True
+      Required = False
+    end
+  end
+  object MyDataSource1: TMyDataSource
+    DataSet = MyQuery1
+    Left = 156
+    Top = 352
+  end
+end

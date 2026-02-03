@@ -1,0 +1,17 @@
+*.exe
+*.json
+*.txt
+tmp/
+dist/
+testing/backup
+testing/lib
+*.lps
+*.lpi~
+*.lrs~
+*.pem
+*.bak
+*.json.bak
+connection.json
+connection.json.bak
+src/lib
+
